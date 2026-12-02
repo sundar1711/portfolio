@@ -7,47 +7,67 @@
 ========================================================= */
 const projects = [
   {
-    status: "Featured — Hackathon Winner",
-    title: "Smart Tomato Crop Advisor",
+    status: "Featured · Live on Railway",
+    title: "Campus Event & Workshop Management System",
     description:
-      "An ML-powered advisory system for farmers: detects tomato leaf disease from a photo and recommends irrigation based on live weather data.",
-    stack: ["Python", "Flask", "Machine Learning", "Python Libraries"],
+      "A role-based campus platform for managing events, workshops and seminars across Admin, Staff and Student accounts.",
+    stack: ["Python Flask", "MySQL", "HTML5", "CSS3", "JavaScript", "Google Gemini API", "Railway"],
     features: [
-      "CNN image-classification model for leaf disease detection, ~91% validation accuracy",
-      "Random Forest model generating a daily LOW / MEDIUM / HIGH irrigation recommendation",
-      "Live weather integration for rainfall, humidity and temperature",
-      "Bilingual (Tamil/English) Gemini-powered chatbot for farmer queries"
+      "Event discovery, online registration and attendance tracking",
+      "Staff assignment, scoring, results and participant leaderboards",
+      "Automated PDF certificates and reports using ReportLab",
+      "Tamil/English Gemini chatbot connected to campus information",
+      "Deployed with Gunicorn and a cloud MySQL database"
     ],
-    demoUrl: "https://smart-agri-advisor-x4lc.onrender.com/",          // left blank intentionally — not hosted yet
-    codeUrl: "https://github.com/lovelysundar07/smart_crop_tomato"
+    demoUrl: "https://campusfinal-production.up.railway.app/",
+    codeUrl: ""
   },
   {
-    status: "Full-Stack · Deployed",
-    title: "Packing List App",
+    status: "Award-winning · Live Demo",
+    title: "Tomato Crop Advisor System",
     description:
-      "A small full-stack travel packing-list app with user-facing frontend and a persistent database backend.",
-    stack: ["React", "Spring Boot", "MongoDB Atlas", "Vercel", "Render"],
+      "A crop advisory application that analyzes tomato leaf images and combines crop information with weather conditions to provide practical guidance.",
+    stack: ["Python", "Flask", "NumPy", "Pandas", "Weather API", "Google Gemini API"],
     features: [
-      "React frontend deployed on Vercel",
-      "Spring Boot REST API backend deployed on Render",
-      "MongoDB Atlas for persistent cloud data storage"
+      "CNN-based tomato leaf disease image classification",
+      "Random Forest-based irrigation recommendation from structured crop data",
+      "Weather-informed guidance using rainfall, humidity and temperature",
+      "Tamil/English chatbot to help farmers understand recommendations",
+      "Won 1st Prize at a state-level hackathon in September 2026"
     ],
-    demoUrl: "https://packinglist-six.vercel.app/",
-    codeUrl: "https://github.com/lovelysundar07/packinglist"
+    demoUrl: "https://smart-agri-advisor-x4lc.onrender.com/",
+    codeUrl: "https://github.com/sundar1711/smart_crop_tomato"
   },
   {
-    status: "Frontend + Backend",
+    status: "Full-Stack · Not Deployed",
+    title: "CivicFix Complaint Portal",
+    description:
+      "A campus maintenance complaint portal that helps students and staff report issues, track progress and route requests to the appropriate team.",
+    stack: ["Python Flask", "MySQL", "SQLite", "Gemini API", "Chart.js"],
+    features: [
+      "Complaint category and priority suggestions, duplicate detection and staff recommendation",
+      "Admin dashboard with complaint analytics and CSV reports",
+      "Natural-language query bar and bilingual Tamil/English chatbot grounded in database records",
+      "Email notifications for important actions and SLA timers for overdue complaints",
+      "Automatic escalation for complaints that pass their service deadline"
+    ],
+    demoUrl: "",
+    codeUrl: ""
+  },
+  {
+    status: "Web Application · Live Demo",
     title: "Hospital Management System",
     description:
-      "A multi-page, role-based web application with separate portals for Patient, Doctor and Admin.",
-    stack: ["React", "Spring Boot", "HTML", "CSS", "JavaScript"],
+      "A responsive, multi-page hospital management web application with separate Patient, Doctor and Admin portals.",
+    stack: ["HTML5", "CSS3", "JavaScript"],
     features: [
-      "Patient dashboard: medicines, dosage timings, treatment history, appointments",
-      "Doctor portal: patient list, daily schedule, treatment records",
-      "Admin panel: doctor assignment, duty scheduling, WhatsApp notifications via wa.me"
+      "Patient dashboard for medicines, dosage timings, attending staff, treatment history and appointments",
+      "Doctor portal with patient list, daily schedule and treatment records",
+      "Admin panel for assigning patients to doctors and scheduling duties",
+      "WhatsApp notification links and responsive layouts using CSS Grid and Flexbox"
     ],
     demoUrl: "https://hospitalmanagement2006.netlify.app/",
-    codeUrl: "https://github.com/lovelysundar07/hospital_management_fresh"
+    codeUrl: "https://github.com/sundar1711/hospital_management_fresh"
   }
 ];
 
@@ -61,30 +81,72 @@ const certifications = [
   {
     type: "prize",
     icon: "🏆",
+    title: "1st Prize — RubyHack'26",
+    event: "Hackathon Winner",
+    meta: "Organized by the Computer Science Department and DCE Technology."
+  },
+  {
+    type: "prize",
+    icon: "🏆",
+    title: "1st Prize — State-Level Hackathon",
+    event: "Tomato Crop Advisor System",
+    meta: "Department of PG Computer Science, Rajapalayam Raju's College, Rajapalayam · 9 September 2026."
+  },
+  {
+    type: "prize",
+    icon: "🏆",
     title: "1st Prize — Web Crafters",
-    event: "QMAZE-2K25, State Level Technical Symposium",
-    meta: "Dept. of Computer Applications, Ayya Nadar Janaki Ammal College, Sivakasi · 4 Feb 2025"
+    event: "QMAZE-2K25 · State-Level Technical Symposium",
+    meta: "Department of Computer Applications, Ayya Nadar Janaki Ammal College, Sivakasi · 4 February 2025."
   },
   {
     type: "prize",
     icon: "🏆",
     title: "1st Prize — Shape Craft",
-    event: "QMAZE-2K26, State Level Technical Symposium",
-    meta: "Dept. of Computer Applications, Ayya Nadar Janaki Ammal College, Sivakasi · 2 Mar 2026"
+    event: "QMAZE-2K26 · State-Level Technical Symposium",
+    meta: "Department of Computer Applications, Ayya Nadar Janaki Ammal College, Sivakasi · 2 March 2026."
+  },
+  {
+    type: "achievement",
+    icon: "💼",
+    title: "3-Month Internship Offer",
+    event: "DCE Technology",
+    meta: "Received an internship offer for the CivicFix Complaint Portal project."
   },
   {
     type: "workshop",
-    icon: "📜",
-    title: "RPA with UiPath",
-    event: "Workshop — Participation Certificate",
-    meta: "Dept. of Information Technology, VHNSN College, Virudhunagar · 11 Dec 2024"
+    icon: "🛠️",
+    title: "Hardware Troubleshooting",
+    event: "Value Added Course",
+    meta: "VHNSN College · September 2026."
   },
   {
     type: "workshop",
     icon: "🤖",
-    title: "Agentic AI and Prompt Engineering",
-    event: "Workshop — Dept. of Information Technology, VHNSN College",
-    meta: "Resource persons: Mr. Manikandan, CEO, W3 Digital Solution, Chennai & Mr. Ranganathan, CEO, Menthee Technologies, Chennai · 4 Jul 2026"
+    title: "Agentic AI & Prompt Engineering",
+    event: "Programme",
+    meta: "W3 Digital Solutions and Menthee Technologies · July 2026."
+  },
+  {
+    type: "workshop",
+    icon: "🎨",
+    title: "UI/UX Webinar",
+    event: "Webinar",
+    meta: "Brand Monk Academy · March 2026."
+  },
+  {
+    type: "workshop",
+    icon: "⚛️",
+    title: "React JS Internship Training",
+    event: "Internship Training Programme",
+    meta: "August 2025."
+  },
+  {
+    type: "workshop",
+    icon: "⚙️",
+    title: "RPA with UiPath",
+    event: "Workshop",
+    meta: "Department of Information Technology, VHNSN College, Virudhunagar · December 2024."
   }
 ];
 
@@ -108,22 +170,11 @@ const skillGroups = [
     ]
   },
   {
-    label: "Frameworks",
+    label: "Frontend & Backend",
     items: [
       { name: "React JS", icon: DEVICON("react") },
-      { name: "Spring Boot", icon: DEVICON("spring") },
+      { name: "Node.js", icon: DEVICON("nodejs") },
       { name: "Flask", icon: DEVICON("flask") }
-    ]
-  },
-  {
-    label: "ML / DL & Automation",
-    items: [
-      { name: "Machine Learning" },
-      { name: "Deep Learning" },
-      { name: "CNN" },
-      { name: "Random Forest" },
-      { name: "Python Libraries" },
-      { name: "n8n" }
     ]
   },
   {
@@ -142,16 +193,20 @@ const skillGroups = [
     ]
   },
   {
-    label: "Tools",
+    label: "Automation & AI Tools",
+    items: [
+      { name: "n8n" },
+      { name: "Claude" },
+      { name: "Google Gemini API" }
+    ]
+  },
+  {
+    label: "Tools & Platforms",
     items: [
       { name: "Git", icon: DEVICON("git") },
+      { name: "GitHub" },
       { name: "VS Code", icon: DEVICON("vscode") },
-      { name: "Jupyter", icon: DEVICON("jupyter") },
-      { name: "Google Colab" },
-      { name: "Spyder" },
-      { name: "MS Office" },
-      { name: "Antigravity" },
-      { name: "Claude" }
+      { name: "MS Office 365" }
     ]
   }
 ];
@@ -191,7 +246,7 @@ function renderProjects() {
     .map((p) => {
       const demoBtn = p.demoUrl
         ? `<a href="${p.demoUrl}" target="_blank" rel="noopener" class="btn btn-primary">Live Demo</a>`
-        : `<span class="btn btn-disabled">Demo coming soon</span>`;
+        : `<span class="btn btn-disabled">${p.status.includes("Not Deployed") ? "Not Deployed" : "Demo unavailable"}</span>`;
       const codeBtn = p.codeUrl
         ? `<a href="${p.codeUrl}" target="_blank" rel="noopener" class="btn btn-outline">Code</a>`
         : "";
@@ -241,7 +296,10 @@ function renderCertifications() {
       </div>`;
   };
 
-  grid.innerHTML = groupHtml("prize", "Prizes") + groupHtml("workshop", "Workshops Attended");
+  grid.innerHTML =
+    groupHtml("prize", "Prizes & Awards") +
+    groupHtml("achievement", "Professional Achievement") +
+    groupHtml("workshop", "Workshops & Training");
 }
 
 /* =========================================================
@@ -358,7 +416,7 @@ function initNav() {
 function initTerminal() {
   const roles = [
     "full-stack developer",
-    "ML/DL learner",
+    "web application developer",
     "networking enthusiast",
     "problem solver"
   ];
