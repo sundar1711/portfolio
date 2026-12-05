@@ -20,7 +20,7 @@ const projects = [
       "Deployed with Gunicorn and a cloud MySQL database"
     ],
     demoUrl: "https://campusfinal-production.up.railway.app/",
-    codeUrl: ""
+    codeUrl: "https://github.com/sundar1711/campus_final"
   },
   {
     status: "Award-winning · Live Demo",
@@ -51,7 +51,7 @@ const projects = [
       "Email notifications for important actions and SLA timers for overdue complaints",
       "Automatic escalation for complaints that pass their service deadline"
     ],
-    demoUrl: "civicfix.up.railway.app",
+    demoUrl: "https://civicfix.up.railway.app",
     codeUrl: "https://github.com/sundar1711/civicfix"
   },
   {
