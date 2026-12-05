@@ -39,7 +39,7 @@ const projects = [
     codeUrl: "https://github.com/sundar1711/smart_crop_tomato"
   },
   {
-    status: "Full-Stack · Not Deployed",
+    status: "Full-Stack · Live Demo",
     title: "CivicFix Complaint Portal",
     description:
       "A campus maintenance complaint portal that helps students and staff report issues, track progress and route requests to the appropriate team.",
@@ -51,8 +51,8 @@ const projects = [
       "Email notifications for important actions and SLA timers for overdue complaints",
       "Automatic escalation for complaints that pass their service deadline"
     ],
-    demoUrl: "",
-    codeUrl: ""
+    demoUrl: "civicfix.up.railway.app",
+    codeUrl: "https://github.com/sundar1711/civicfix"
   },
   {
     status: "Web Application · Live Demo",
